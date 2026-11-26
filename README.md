@@ -123,4 +123,4 @@ This is a cleaned snapshot of the supplied codebase. Integrations require extern
 
 ## License
 
-Add a license only after confirming you have permission to publish the source and diagrams.
+Open Source
